@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Search App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+
+<h1>🎬 Movie Search App</h1>
+
+<div class="search-box">
+
+<input
+type="text"
+id="search-input"
+placeholder="Search Movies...">
+
+<button id="search-btn">
+<i class="fa-solid fa-magnifying-glass"></i>
+Search
+</button>
+
+</div>
+
+</header>
+
+
+<div class="loading" id="loading">
+
+Loading Movies...
+
+</div>
+
+
+<div id="movie-container" class="movie-container">
+
+</div>
+
+
+<div class="pagination">
+
+<button id="prev-btn">
+
+Previous
+
+</button>
+
+<span id="page-number">
+
+1
+
+</span>
+
+<button id="next-btn">
+
+Next
+
+</button>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
